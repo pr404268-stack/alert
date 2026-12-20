@@ -1,0 +1,23 @@
+<!-- Question 16: Display Input Value
+Create a text input and a Submit button. 
+When the user enters their name and clicks 
+Submit, display "Welcome, [Name]" 
+using an alert box. -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="p" placeholder="enter the name">
+    <button onclick="a()">Submit</button>
+</body>
+<script>
+    function a(){
+       let name = document.getElementById('p').value;
+        alert("Welcome ,"+ name);
+    }
+</script>

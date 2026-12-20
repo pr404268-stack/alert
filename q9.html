@@ -1,0 +1,44 @@
+<!-- Question 19: Image Click Alert
+Display three different fruit images. 
+When the user clicks any image, display 
+the corresponding fruit name using 
+an alert box. -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <img id="banana" src="banana.jpg" width="120">
+    <br>
+    <br>
+    <button onclick="f1()">click</button>
+    <br>
+    <img id="apple" src="orange.jpg" width="150">
+    <br>
+    <br>
+    <button onclick="f2()">click</button>
+    <br>
+    <img id="orange" src="apple.jpg" width="130">
+    <br>
+    <button onclick="f3()">click</button>
+</body>
+<script>
+    function f1(){
+        let b=document.getElementById('banana').value;
+        alert("The fruit name banana"+b)
+    }
+    function f2(){
+        let o=document.getElementById('orange').value;
+        alert("The fruit name orange"+o)
+    }
+    function f3(){
+        let a=document.getElementById('apple').value;
+        alert("The fruit name apple"+a)
+    }
+
+</script>
+</html>

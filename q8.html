@@ -1,0 +1,36 @@
+<!-- Question 18: Registration Form
+Create a registration form containing Name, 
+Email and Mobile Number. When the user clicks
+Register, display all the entered information 
+using an alert box. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <input type="text" id="name" placeholder="enter the name">
+    <br><br>
+    <input type="email" id="email" placeholder="enter the email id">
+    <br><br>
+    <input type="number" id="phone" placeholder="enter the phone no">
+    <br><br>
+    <button onclick="r">Register</button>
+    
+</body>
+<script>
+    function r(){
+        let name=document.getElementById('name').value;
+        
+        let email=document.getElementById('email').value;
+        
+        let phone=document.getElementById('phone').value;
+        alert("name"+name);
+        alert("email"+email);
+        alert("phone"+phone);
+
+    }
+</script>

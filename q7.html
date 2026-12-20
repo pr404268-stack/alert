@@ -1,0 +1,53 @@
+<!-- Question 17: Simple Calculator
+Create two number input fields and four buttons 
+named Add, Subtract, Multiply and Divide.
+Display the calculation result using an 
+alert box. -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="number" id="no1" placeholder="Enter the no=">
+    <br><br>
+    <input type="number" id="no2" placeholder="Enter the no=">
+    <br><br>
+    <button onclick="add()">ADD</button>
+    <br><br>
+    <button onclick="sub()">SUBTRACTION</button>
+    <br><br>
+    <button onclick="mul()">MULTIPLY</button>
+    <br><br>
+    <button onclick="div()">DIVIDE</button>
+</body>
+<script>
+    function add(){
+        let a= Number(document.getElementById('no1').value);
+        let b=Number(document.getElementById('no2').value);
+        
+        alert("The sum is="+(a+b));
+    }
+
+    function sub(){
+        let a= Number(document.getElementById('no1').value);
+        let b =Number(document.getElementById('no2').value);
+        alert("The sum is="+(a-b));
+    }
+    function mul(){
+        let a=Number(document.getElementById('no1').value);
+        let b=Number(document.getElementById('no2').value);
+
+        alert("The sum is="+(a*b));
+    }
+    function div(){
+        let a=Number(document.getElementById('no1').value);
+        let b=Number(document.getElementById('no2').value);
+        alert("The sum is="+(a/b));
+    }
+    
+</script>
+</html>
